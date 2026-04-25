@@ -4,24 +4,24 @@
 
   <!-- English version -->
   <url>
-    <loc>https://your-domain.com/</loc>
+    <loc>https://ai-enginnering-journey.vercel.app/</loc>
     <lastmod>2025-04-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://your-domain.com/"/>
-    <xhtml:link rel="alternate" hreflang="ka" href="https://your-domain.com/ka"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://your-domain.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ai-enginnering-journey.vercel.app/"/>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://ai-enginnering-journey.vercel.app/ka"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ai-enginnering-journey.vercel.app/"/>
   </url>
 
   <!-- Georgian version -->
   <url>
-    <loc>https://your-domain.com/ka</loc>
+    <loc>https://ai-enginnering-journey.vercel.app/ka</loc>
     <lastmod>2025-04-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://your-domain.com/"/>
-    <xhtml:link rel="alternate" hreflang="ka" href="https://your-domain.com/ka"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://your-domain.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ai-enginnering-journey.vercel.app/"/>
+    <xhtml:link rel="alternate" hreflang="ka" href="https://ai-enginnering-journey.vercel.app/ka"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ai-enginnering-journey.vercel.app/"/>
   </url>
 
 </urlset>

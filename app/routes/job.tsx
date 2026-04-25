@@ -1,7 +1,7 @@
 import type { Route } from "./+types/job";
 import { JobPage } from "../components/JobPage";
 
-const BASE = "https://your-domain.com";
+const BASE = "https://ai-enginnering-journey.vercel.app";
 
 export function meta({}: Route.MetaArgs) {
   return [
